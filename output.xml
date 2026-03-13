@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-03-13T19:33:18.935380" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Login" source="C:\Users\HP\PycharmProject\PythonProject\Robotframe1_Task19\Test\test_login.robot">
+<test id="s1-t1" name="Verify Login With Valid Credentials" line="7">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-13T19:33:19.423040" level="INFO">Opening browser 'Chrome' to base url 'https://robotsparebinindustries.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-13T19:33:19.422538" elapsed="1.772832"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-13T19:33:21.196225" elapsed="1.912776"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-13T19:33:23.109448" elapsed="0.047790"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:19.421170" elapsed="3.736286"/>
+</kw>
+<kw name="Login To Application" owner="login_page">
+<kw name="Enter Username" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-13T19:33:23.160308" level="INFO">Typing text 'maria' into text field 'id:username'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T19:33:23.159637" elapsed="0.195746"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:23.158963" elapsed="0.196772"/>
+</kw>
+<kw name="Enter Password" owner="login_page">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-13T19:33:23.357718" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-03-13T19:33:23.422664" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T19:33:23.357024" elapsed="0.169878"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:23.356244" elapsed="0.170851"/>
+</kw>
+<kw name="Submit Login" owner="login_page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-13T19:33:23.528148" level="INFO">Clicking button 'xpath://button["Log in"]'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T19:33:23.527796" elapsed="0.148265"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:23.527375" elapsed="0.148883"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:23.158172" elapsed="0.518220"/>
+</kw>
+<kw name="Verify Login Successful" owner="dashboard_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGOUT_BUTTON}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-13T19:33:23.677516" elapsed="0.986771"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-03-13T19:33:24.675923" level="INFO">Current page contains element 'id:logout'.</msg>
+<arg>${LOGOUT_BUTTON}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-03-13T19:33:24.664877" elapsed="0.011257"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:23.677015" elapsed="0.999376"/>
+</kw>
+<kw name="Logout From Application" owner="dashboard_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-13T19:33:24.678353" level="INFO">Clicking element 'id:logout'.</msg>
+<arg>${LOGOUT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T19:33:24.677805" elapsed="0.116356"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:24.677057" elapsed="0.117414"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-13T19:33:24.795140" elapsed="2.414304"/>
+</kw>
+<status status="PASS" start="2026-03-13T19:33:19.419787" elapsed="7.790792"/>
+</test>
+<status status="PASS" start="2026-03-13T19:33:18.938532" elapsed="8.274838"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Login" id="s1" pass="1" fail="0" skip="0">Test Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
